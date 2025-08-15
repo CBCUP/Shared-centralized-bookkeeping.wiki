@@ -1,5 +1,5 @@
 Welcome to the Shared-centralized-bookkeeping wiki!
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
