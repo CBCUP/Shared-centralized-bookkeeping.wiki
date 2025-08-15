@@ -1,4 +1,3 @@
-Welcome to the Shared-centralized-bookkeeping wiki!
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
